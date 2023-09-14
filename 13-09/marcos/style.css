@@ -1,0 +1,54 @@
+/* comentarios */
+
+* {
+    margin: 0px;
+    padding: 0px;
+  }
+
+  .container {
+    position: absolute;
+  }
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  header {
+    background-color: rgb(57, 65, 65);
+    padding: 15px;
+  }
+
+  header h1 {
+    text-align: center;
+    color: white;
+    padding: 10px;
+  }
+
+  header nav a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
+    padding: 5px;
+    border-radius: 10px;
+  }
+
+  header nav a:hover {
+    background-color: white;
+    color: rgb(0, 0, 0);
+    transition: 0.5s;
+  }
+
+  .container p {
+    position: relative;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .container ul {
+    text-align: center;
+  }
+
+  .container li {
+    list-style: none;
+    font-weight: bold;
+  }
